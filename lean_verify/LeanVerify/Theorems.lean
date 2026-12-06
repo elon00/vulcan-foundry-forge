@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms vulcan_foundry_forge_reentrancy_blocked
+#print axioms vulcan_foundry_forge_underpaid_rejected
+#print axioms vulcan_foundry_forge_zero_owner_rejected
+#print axioms vulcan_foundry_forge_mint_preserves_cap
+#print axioms vulcan_foundry_forge_mint_conserves_supply_diff
+end LeanVerify
